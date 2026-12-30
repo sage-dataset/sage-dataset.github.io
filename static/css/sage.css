@@ -365,3 +365,8 @@ img { max-width: 100%; height: auto; }
 /* team: centered rows, including a partial last row */
 .team { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.1rem .9rem; max-width: 900px; margin: 0 auto; }
 .team .member { flex: 0 0 clamp(120px, 17%, 160px); }
+
+/* ---------- sage sprig logo (same as the talk title slide) ---------- */
+.ag-nav .brand { display: inline-flex; align-items: center; gap: .35rem; flex: none; }
+.ag-nav .brand img { height: 26px; width: auto; }
+.wordmark img { height: 1.75em; width: auto; }
